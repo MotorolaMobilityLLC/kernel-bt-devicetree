@@ -3,6 +3,9 @@ dtbo-y += canoe-peach-bt.dtbo
 dtbo-y += canoe-wcn786x-bt.dtbo
 dtbo-y += canoe-kiwi-bt.dtbo
 dtbo-y += canoep-hdk-peach-bt.dtbo
+dtbo-y += canoe-cdp-kiwi-no-l6k.dtbo
+dtbo-y += canoe-cdp-peach-no-l6k.dtbo
+dtbo-y += canoe-wcn786x-no-l6k.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_PINEAPPLE),y)
