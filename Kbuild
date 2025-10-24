@@ -45,6 +45,12 @@ dtbo-y += alor-peach-bt.dtbo
 dtbo-y += alor-wcn7750-bt.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_ART), y)
+dtbo-y += art-fig-bt.dtbo
+dtbo-y += art-peach-bt.dtbo
+dtbo-y += art-fig-bt-uart.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
