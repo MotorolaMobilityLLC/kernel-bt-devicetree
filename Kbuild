@@ -3,6 +3,9 @@ dtbo-y += canoe-peach-bt.dtbo
 dtbo-y += canoe-wcn786x-bt.dtbo
 dtbo-y += canoe-kiwi-bt.dtbo
 dtbo-y += canoep-hdk-peach-bt.dtbo
+dtbo-y += canoe-cdp-kiwi-no-l6k.dtbo
+dtbo-y += canoe-cdp-peach-no-l6k.dtbo
+dtbo-y += canoe-wcn786x-no-l6k.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_PINEAPPLE),y)
@@ -20,11 +23,6 @@ endif
 
 ifeq ($(CONFIG_ARCH_RAVELIN), y)
 dtbo-y += ravelin-bt.dtbo
-endif
-
-ifeq ($(CONFIG_ARCH_ALOR), y)
-dtbo-y += alor-peach-bt.dtbo
-dtbo-y += alor-wcn7750-bt.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_TUNA),y)
