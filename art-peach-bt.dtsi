@@ -41,7 +41,7 @@
 			nvmem-cell-names = "fmd_set", "fmd_chg_pon", "fmd_cnt2_stop";
 			clocks = <&rpmhcc RPMH_RF_CLK1>;
 			clock-names = "bt_rf_clk1";
-			"qcom,peach-bt";
+			qcom,peach-bt;
 			pinctrl-names = "bt_uwb_en", "sw_ctrl", "bt_fmd_clk_en";
 			pinctrl-0 = <&bt_uwb_en>;
 			pinctrl-1 = <&cnss_bt_sw_ctrl>;
