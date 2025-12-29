@@ -6,7 +6,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "art-fig-bt.dtsi"
+#include "art-peach-bt.dtsi"
 
 / {
 	model = "Qualcomm Technologies, Inc. Art MTP + Peach + SN200U + QMP1000";
