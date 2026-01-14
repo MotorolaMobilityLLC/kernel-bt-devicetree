@@ -12,8 +12,7 @@
 	model = "Qualcomm Technologies, Inc. Art MTP + Peach + SN200U + QMP1000";
 	compatible = "qcom,art-mtp", "qcom,art", "qcom,artp-mtp", "qcom,artp",
 			"qcom,mtp";
-	qcom,msm-id = <707 0x10000>, <707 0x20000>, <755 0x10000>, <755 0x20000>,
-			<708 0x10000>, <708 0x20000>;
-	qcom,board-id = <1 0>, <11 0>, <0x15 0>, <0x21 0>,
-			<0x30108 0>, <0x20015 0>, <0x30008 0>;
+	qcom,msm-id = <707 0x10000>, <707 0x20000>, <708 0x10000>, <708 0x20000>,
+                        <755 0x10000>, <755 0x20000>, <760 0x10000>, <760 0x20000>;
+	qcom,board-id = <0x20015 0>, <0x30008 0>, <0x30108 0>;
 };
