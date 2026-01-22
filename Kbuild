@@ -51,6 +51,10 @@ dtbo-y += art-peach-bt.dtbo
 dtbo-y += art-fig-bt-uart.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_MALABAR), y)
+dtbo-y += malabar-bt.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
