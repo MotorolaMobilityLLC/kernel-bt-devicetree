@@ -83,6 +83,10 @@ dtbo-y += art-fig-bt-uart.dtbo
 dtbo-y += arth-fig-bt.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_PIKACHU), y)
+dtbo-y += pikachu-wcn786x-bt.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
