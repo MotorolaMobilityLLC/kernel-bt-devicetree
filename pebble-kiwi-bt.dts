@@ -1,0 +1,14 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ */
+
+/dts-v1/;
+/plugin/;
+
+#include "pebble-kiwi-bt.dtsi"
+
+/ {
+	model = "Qualcomm Technologies, Inc. Pebble SoCs";
+	compatible = "qcom,pebble", "qcom,pebble", "qcom,pebble-cdp", "qcom,pebble-mtp";
+};

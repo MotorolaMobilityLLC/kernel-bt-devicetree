@@ -80,6 +80,11 @@ ifeq ($(CONFIG_ARCH_ART), y)
 dtbo-y += art-fig-bt.dtbo
 dtbo-y += art-peach-bt.dtbo
 dtbo-y += art-fig-bt-uart.dtbo
+dtbo-y += arth-fig-bt.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_PIKACHU), y)
+dtbo-y += pikachu-wcn786x-bt.dtbo
 endif
 
 always-y        := $(dtb-y) $(dtbo-y)
