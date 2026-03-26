@@ -1,0 +1,21 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ * base art-fig-bt.dts
+ */
+
+/dts-v1/;
+/plugin/;
+
+#include "art-fig-wukong-common.dtsi"
+
+/ {
+	model = "wukong";
+	compatible = "qcom,art", "qcom,artp", "qcom,arth", "qcom,arth-cdp", "qcom,arth-rcm";
+	qcom,msm-id = <707 0x10000>, <707 0x20000>, <708 0x10000>, <708 0x20000>,
+		<755 0x10000>, <755 0x20000>, <760 0x10000>, <760 0x20000>;
+	qcom,board-id = <1 0>, <8 0>, <11 0>, <15 0>, <0x15 0>, <0x21 0>,
+		<0x10001 0>, <0x10008 0>, <0x10031 0>, <0x1000b 0>, <0x10015 0>,
+		<0x10208 0>, <0x20008 0>, <0x2000b 0>, <0x30108 0>,
+		<0x40008 0>, <0x50001 0> ;
+};

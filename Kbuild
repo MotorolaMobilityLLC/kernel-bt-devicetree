@@ -96,6 +96,11 @@ dtbo-y += seraph-bt.dtbo
 dtbo-y += seraph-qar-bt.dtbo
 endif
 
+ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
+
+dtbo-$(CONFIG_WUKONG_DTB) += art-fig-wukong-evb.dtbo 
+
+else
 ifeq ($(CONFIG_ARCH_ART), y)
 dtbo-y += art-fig-bt.dtbo
 dtbo-y += art-peach-bt.dtbo
@@ -108,6 +113,7 @@ endif
 ifeq ($(CONFIG_ARCH_PIKACHU), y)
 dtbo-y += pikachu-wcn786x-bt.dtbo
 endif
+endif  # end of CONFIG_MMI_DEVICE_DTBS
 
 ifeq ($(CONFIG_ARCH_PEBBLE), y)
 dtbo-y += pebble-fig-bt.dtbo
