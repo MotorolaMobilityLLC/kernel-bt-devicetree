@@ -66,6 +66,13 @@ ifeq ($(CONFIG_ARCH_X1E80100), y)
 dtbo-y += x1e80100-kiwi-bt.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_CHORA), y)
+dtbo-y += chora-wcn6450-bt.dtbo
+dtbo-y += chora-wcn7750-bt.dtbo
+dtbo-y += chora-wcn6450-Bonefish-bt.dtbo
+dtbo-y += chora-wcn7750-Bonefish-bt.dtbo
+dtbo-y += ravelin-bt.dtbo
+endif
 
 ifeq ($(CONFIG_ARCH_MALABAR), y)
 dtbo-y += malabar-bt.dtbo
@@ -90,4 +97,3 @@ endif
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
-
