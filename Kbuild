@@ -95,6 +95,11 @@ ifeq ($(CONFIG_ARCH_PIKACHU), y)
 dtbo-y += pikachu-wcn786x-bt.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_PEBBLE), y)
+dtbo-y += pebble-fig-bt.dtbo
+dtbo-y += pebble-wcn7750-bt.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
