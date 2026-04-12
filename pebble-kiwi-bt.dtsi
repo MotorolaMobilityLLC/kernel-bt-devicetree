@@ -7,7 +7,7 @@
 #include <dt-bindings/clock/qcom,rpmh.h>
 
 &pmh0104_c_gpios {
-	bt_uwb_en: bt_uwb_en {
+	bt_en: bt_en {
 		pins = "gpio6";
 		function = "normal";
 		input-disable;
@@ -29,7 +29,7 @@
 &soc {
 	bluetooth: bt_kiwi {
 			compatible = "qcom,kiwi";
-        	pinctrl-names = "bt_en", "sw_ctrl";
+			pinctrl-names = "bt_en", "sw_ctrl";
 			pinctrl-0 = <&bt_en>;
 			pinctrl-1 = <&cnss_bt_sw_ctrl>;
 			/* List of GPIOs to be setup for interrupt wakeup capable*/
