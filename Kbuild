@@ -48,6 +48,10 @@ ifeq ($(CONFIG_ARCH_KHAJE),y)
 dtbo-y += khaje-bt.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_SCUBA),y)
+dtbo-y += scuba-bt.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_PARROT), y)
 dtbo-y += parrot-wcn3990-bt.dtbo
 dtbo-y += parrot-wcn6750-bt.dtbo
