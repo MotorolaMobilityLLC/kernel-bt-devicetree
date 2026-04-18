@@ -93,6 +93,7 @@ dtbo-y += art-fig-bt.dtbo
 dtbo-y += art-peach-bt.dtbo
 dtbo-y += art-fig-bt-uart.dtbo
 dtbo-y += arth-fig-bt.dtbo
+dtbo-y += art-fig-pro-bt.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_PIKACHU), y)
