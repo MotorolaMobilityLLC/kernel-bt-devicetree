@@ -103,7 +103,7 @@
 &spi17 {
 	status = "ok";
 	spi_cnss {
-		compatible = "qcom,spi-cnss";
+		compatible = "qcom,spi-cnss-fig";
 		reg = <0>;
 		spi-max-freq = <32000000>;
 		interrupt-parent = <&tlmm>;

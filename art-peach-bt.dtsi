@@ -75,6 +75,12 @@
 			/* WLAN CX regulator for FMD feature */
 			qcom,bt-vdd-wlan-aon-supply = <&S1J>;
 			qcom,bt-vdd-wlan-aon-config = <892000 1000000 0 0 1>;
+
+			qcom,pdc_init_table =
+				"{class: wlan_pdc, ss: rf, res: S2J1.m, enable: 1}",
+				"{class: wlan_pdc, ss: rf, res: S2J1.v, enable: 1}",
+				"{class: wlan_pdc, ss: rf, res: S2J1.v, upval: 876}",
+				"{class: wlan_pdc, ss: rf, res: S2J1.v, dwnval: 876}";
 	};
 };
 
