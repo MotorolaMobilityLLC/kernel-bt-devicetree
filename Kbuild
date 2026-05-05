@@ -93,6 +93,7 @@ dtbo-y += art-fig-bt.dtbo
 dtbo-y += art-peach-bt.dtbo
 dtbo-y += art-fig-bt-uart.dtbo
 dtbo-y += arth-fig-bt.dtbo
+dtbo-y += art-fig-pro-bt.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_PIKACHU), y)
@@ -102,6 +103,8 @@ endif
 ifeq ($(CONFIG_ARCH_PEBBLE), y)
 dtbo-y += pebble-fig-bt.dtbo
 dtbo-y += pebble-wcn7750-bt.dtbo
+dtbo-y += pebble-kiwi-bt.dtbo
+dtbo-y += pebble-peach-bt.dtbo
 endif
 
 always-y        := $(dtb-y) $(dtbo-y)
