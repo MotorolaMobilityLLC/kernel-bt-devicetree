@@ -10,7 +10,8 @@
 
 / {
 	model = "Qualcomm Technologies, Inc. Pebble SoCs";
-	compatible = "qcom,pebble", "qcom,pebble", "qcom,pebble-cdp", "qcom,pebble-mtp";
-	qcom,msm-id = <735 0x10000>, <741 0x10000>;
+	compatible = "qcom,pebble", "qcom,pebble", "qcom,pebble-cdp", "qcom,pebble-mtp",
+	 "qcom,pebble-rcm", "qcom,pebblep-rcm", "qcom,rcm";
+	qcom,msm-id = <735 0x10000>, <735 0x10001>, <741 0x10000>, <741 0x10001>;
 	qcom,board-id = <0x10208 0x0>, <0x30015 0x0>, <0x60008 0x0>, <0x20308 0x0>;
 };
