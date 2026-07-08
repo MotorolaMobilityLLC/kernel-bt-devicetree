@@ -121,6 +121,11 @@ dtbo-y += coast-wcn7750-bt.dtbo
 dtbo-y += coast-wcn6750-bt.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_MAHUA),y)
+dtbo-y += mahua-kiwi-bt.dtbo
+dtbo-y += mahua-wcn7760-bt.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo

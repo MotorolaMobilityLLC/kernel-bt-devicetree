@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+* Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+*/
+
+/dts-v1/;
+/plugin/;
+#include "mahua-kiwi-bt.dtsi"
+
+/ {
+             model = "Qualcomm Technologies, Inc. Mahua"; 
+             compatible = "qcom,mahua-qcb", "qcom,mahua", "qcom,qcb",
+             "qcom,mahua-crd", "qcom,crd",
+             "qcom,mahua-rcm","qcom,rcm",
+             "qcom,mahua-idp","qcom,idp";
+             qcom,msm-id = <693 0x10000>;
+             qcom,board-id =<40 0>, <34 0>, <43 0>, <21 0>;
+
+};
