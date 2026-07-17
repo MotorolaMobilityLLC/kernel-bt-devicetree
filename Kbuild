@@ -14,6 +14,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_X1P42100), y)
 dtbo-y += x1p42100-kiwi-bt.dtbo
+dtbo-y += x1p42100-cologne-bt.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_PINEAPPLE),y)
