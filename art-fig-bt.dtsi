@@ -79,6 +79,16 @@
 	};
 };
 
+&soc {
+	qcom,glinkpkt {
+		qcom,glinkpkt-ble-sensor-ctrl {
+			qcom,glinkpkt-edge = "adsp";
+			qcom,glinkpkt-ch-name = "ble_sensor_ctrl";
+			qcom,glinkpkt-dev-name = "ble_sensor_ctrl";
+		};
+	};
+};
+
 &swr4 {
 	btswr_slave: btswr-slave {
 		compatible = "qcom,btfmswr_slave";
