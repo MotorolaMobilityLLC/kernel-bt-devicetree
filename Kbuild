@@ -14,6 +14,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_X1P42100), y)
 dtbo-y += x1p42100-kiwi-bt.dtbo
+dtbo-y += x1p42100-cologne-bt.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_PINEAPPLE),y)
@@ -113,6 +114,11 @@ dtbo-y += pebble-fig-bt.dtbo
 dtbo-y += pebble-wcn7750-bt.dtbo
 dtbo-y += pebble-kiwi-bt.dtbo
 dtbo-y += pebble-peach-bt.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_COAST),y)
+dtbo-y += coast-wcn7750-bt.dtbo
+dtbo-y += coast-wcn6750-bt.dtbo
 endif
 
 always-y        := $(dtb-y) $(dtbo-y)
