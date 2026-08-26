@@ -52,13 +52,13 @@
 		qcom,bt-vdd-ipa-2p2-supply = <&S4B>; /* VDDR IPA 2P2 LDO */
 
 		qcom,bt-vdd-io-config = <1800000 1800000 0 1>;
-		qcom,bt-vdd-aon-config = <620000 1012000 0 1>;
-		qcom,bt-vdd-dig-config  = <620000 1012000 0 1>;
-		qcom,bt-vdd-rfa-0p8-config = <620000 1012000 0 1>;
-		qcom,bt-vdd-rfa-0p9-config = <620000 1012000 0 1>;
+		qcom,bt-vdd-aon-config = <824000 1012000 0 1>;
+		qcom,bt-vdd-dig-config  = <824000 1012000 0 1>;
+		qcom,bt-vdd-rfa-0p8-config = <824000 1012000 0 1>;
+		qcom,bt-vdd-rfa-0p9-config = <824000 1012000 0 1>;
 		qcom,bt-vdd-rfa1-config = <1824000 1900000 0 1>;
 		qcom,bt-vdd-rfa2-config = <1200000 1352000 0 1>;
-		qcom,bt-vdd-ipa-2p2-config = <2200000 2700000 0 1>;
+		qcom,bt-vdd-ipa-2p2-config = <2200000 2608000 0 1>;
 	};
 };
 
