@@ -7,7 +7,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "art-fig-wukong-common.dtsi"
+#include "art-fig-bt.dtsi"
 
 #define WUKONG_RADIO_NA 2
 
